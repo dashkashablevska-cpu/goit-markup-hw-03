@@ -1,16 +1,26 @@
+:root {
+    --primary-font: "Roboto", sans-serif;
+    --secondary-font: "Raleway", sans-serif;
+    --primary-text-color: #434455;
+    --dark-text-color: #2e2f42;
+    --light-text-color: #f4f4fd;
+    --accent-color: #4d5ae5;
+    --white-color: #ffffff;
+    --hero-btn-hover: #404bbf;
+}
+
+p,
 h1,
 h2,
 h3,
 h4,
 h5,
-h6,
-p {
+h6 {
     margin-top: 0;
     margin-bottom: 0;
 }
 
-ul,
-ol {
+ul {
     margin-top: 0;
     margin-bottom: 0;
     padding-left: 0;
@@ -19,6 +29,7 @@ ol {
 
 a {
     text-decoration: none;
+    color: currentColor;
 }
 
 img {
@@ -28,20 +39,39 @@ img {
 }
 
 body {
-    font-family: 'Roboto', sans-serif;
-    background-color: #FFFFFF;
-    color: #434455;
+    font-family: var(--primary-font);
+    color: var(--primary-text-color);
+    background-color: var(--white-color);
+    letter-spacing: 0.02em;
+}
+
+.container {
+    max-width: 1158px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip-path: inset(100%);
+    clip: rect(0 0 0 0);
+    overflow: hidden;
 }
 
 .logo {
-    font-family: 'Raleway', sans-serif;
+    font-family: var(--secondary-font);
     font-weight: 700;
     font-size: 18px;
-    line-height: 1.33;
+    line-height: 1.17;
     letter-spacing: 0.03em;
     text-transform: uppercase;
-}
-
-.logo-accent {
-    color: #4D5AE5;
+    color: var(--accent-color);
 }
