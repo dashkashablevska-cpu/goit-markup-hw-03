@@ -7,17 +7,17 @@
     align-items: center;
 }
 
-.header-nav {
-    display: flex;
-    align-items: center;
-}
-
 .header-logo {
     margin-right: 76px;
 }
 
 .header-logo .logo-accent {
     color: var(--dark-text-color);
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
 }
 
 .nav-list {

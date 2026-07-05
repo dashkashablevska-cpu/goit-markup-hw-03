@@ -1,5 +1,5 @@
 .team-section {
-    background-color: var(--light-bg-color);
+    background-color: #f4f4fd;
     padding: 120px 0;
 }
 
@@ -26,7 +26,7 @@
 }
 
 .team-card-content {
-    padding: 32px 0;
+    padding: 32px 16px;
     text-align: center;
 }
 
